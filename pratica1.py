@@ -1,0 +1,6 @@
+import MYTOOLS
+
+MYTOOLS.e_real(100)
+MYTOOLS.pi_real(100)
+print(MYTOOLS.PI_INT)
+print(MYTOOLS.E_INT)
